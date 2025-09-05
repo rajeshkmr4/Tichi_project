@@ -1,0 +1,19 @@
+{
+  "name": "tichi_project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "playwright": "^1.55.0"
+  },
+  "devDependencies": {
+    "@babel/register": "^7.28.3"
+  }
+}
